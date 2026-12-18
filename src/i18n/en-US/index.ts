@@ -3,6 +3,12 @@ export default {
     name: "Falindrith's Monster Maker",
     ogl: 'OGL 1.0',
     privacy: 'Privacy',
+    privacyTitle: 'Privacy Note',
+    privacyContents: {
+      '1': 'None of the data on this page ever leaves your browser, unless you export it with the provided export tools. Additionally, no AI is being trained on monster data input in to this site. Your creations are yours, and yours alone.',
+      '2': 'Additionally, this page collects no data about you, except for data that Github Pages (our hosting provider) almost certainly logs. There are no trackers on this page, no analytics to worry about. However, this means that I actually don\'t know how many people are using the site, so if you like it (or not!), send me a note.',
+      '3': 'I have no intent to change any of this as long my name is in the title of the app.'
+    }
   },
   monster: {
     name: 'Name',

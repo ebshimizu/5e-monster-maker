@@ -85,27 +85,21 @@
   </q-dialog>
   <q-dialog v-model="privacyDialog">
     <q-card>
-      <q-card-section><div class="text-h6">Privacy Note</div></q-card-section>
+      <q-card-section
+        ><div class="text-h6">{{ $t('app.privacyTitle') }}</div></q-card-section
+      >
       <q-separator />
       <q-card-section>
         <div class="text-body2">
-          None of the data on this page ever leaves your browser, unless you
-          export it with the provided export tools. Additionally, no AI is being
-          trained on monster data input in to this site. Your creations are
-          yours, and yours alone.
+          {{ $t('app.privacyContents.1') }}
         </div>
         <br />
         <div class="text-body2">
-          Additionally, this page collects no data about you, except for data
-          that Github Pages (our hosting provider) almost certainly logs. There
-          are no trackers on this page, no analytics to worry about. However,
-          this means that I actually don't know how many people are using the
-          site, so if you like it (or not!), send me a note!
+          {{ $t('app.privacyContents.2') }}
         </div>
         <br />
         <div class="text-body2">
-          I have no intent to change any of this as long my name is in the title
-          of the app.
+          {{ $t('app.privacyContents.3') }}
         </div>
         <br />
         <div class="text-body2">- Falindrith</div>
