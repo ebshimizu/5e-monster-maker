@@ -1,6 +1,26 @@
 <template>
   <q-timeline color="secondary">
     <q-timeline-entry
+      title="v2.4.4"
+      subtitle="Minor Update - 12/17/2026"
+      icon="build"
+      color="primary"
+    >
+      <div class="text-body2">
+        <ul>
+          <li>
+            <github-issue-link :issue="188" /> Hide the long range of a ranged
+            attack if it is shorter than the standard range.
+          </li>
+          <li>
+            Added a privacy note. It's not a policy because I don't collect
+            anything, but it should be there to reassure people given the state
+            of the world.
+          </li>
+        </ul>
+      </div>
+    </q-timeline-entry>
+    <q-timeline-entry
       title="v2.4.3"
       subtitle="Maintenance - 5/17/2026"
       icon="build"
