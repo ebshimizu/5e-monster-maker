@@ -236,10 +236,16 @@ export function useProcessTokens() {
 
     // range
     const meleeRange = t('editor.attack.meleeRange', [context.range.reach])
-    const rangeRange = t('editor.attack.rangeRange', [
-      context.range.standard,
-      context.range.long,
-    ])
+
+    // in the event that the long range is less or equal to standard range, we don't render the long range
+    const rangeRange =
+      context.range.long <= context.range.standard
+        ? t('editor.attack.singleRangeRange', [context.range.standard])
+        : t('editor.attack.rangeRange', [
+            context.range.standard,
+            context.range.long,
+          ])
+
     const bothRange = t('editor.attack.bothRange', [
       context.range.reach,
       context.range.standard,
@@ -265,7 +271,7 @@ export function useProcessTokens() {
             count: N2W.toWords(context.targets),
           },
           context.targets
-        )}`
+        )}.`
       )
     } else {
       input = input.replace(/\{attack.targets\}/gi, '')
