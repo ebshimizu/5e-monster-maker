@@ -1,7 +1,8 @@
 export default {
   app: {
     name: "Falindrith's Monster Maker",
-    ogl: 'Open Gaming License 1.0',
+    ogl: 'OGL 1.0',
+    privacy: 'Privacy',
   },
   monster: {
     name: 'Name',

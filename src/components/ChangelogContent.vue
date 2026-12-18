@@ -12,6 +12,11 @@
             <github-issue-link :issue="188" /> Hide the long range of a ranged
             attack if it is shorter than the standard range.
           </li>
+          <li>
+            Added a privacy note. It's not a policy because I don't collect
+            anything, but it should be there to reassure people given the state
+            of the world.
+          </li>
         </ul>
       </div>
     </q-timeline-entry>
